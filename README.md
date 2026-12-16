@@ -6,6 +6,10 @@
 
 > **Batas Domain (Scope & Boundary Note):** Perangkat lunak ini ditujukan secara ketat untuk **simulasi lab, riset, edukasi, dan pengujian konsep (`LAB_SIMULATION_ONLY`)**. Bukan perangkat avionik produksi dan tidak mengklaim sertifikasi kelaikan udara (DO-178C, DO-254, DO-326A/ED-202A).
 
+### Di Mana ZentyAeroPQC Beroperasi? (Anti-Salah-Paham)
+* **✅ Beroperasi di Lapisan Darat & Lab:** Server/workstation darat, verifikasi *software supply chain* MRO/OEM (*pre-flight* sebelum artefak diserahkan ke jalur *loader* bersertifikasi), pemindaian *Aero-CBOM* sertifikat X.509 darat, simulasi overhead datalink ACARS/SATCOM, serta *Ground Control Station* (GCS) UAV/drone riset non-sertifikasi pesawat komersial.
+* **⛔ TIDAK Dihubungkan Langsung ke Pesawat Terbang:** Aplikasi desktop ini maupun **ZentyRaspy** **tidak boleh** dicolokkan ke bus avionik pesawat komersial (ARINC 429 / AFDX), *Flight Management System*, atau komputer kendali terbang tanpa sertifikasi resmi otoritas penerbangan.
+
 ---
 
 ## Mengapa 100% Lokal & Sovereign Air-Gap?
