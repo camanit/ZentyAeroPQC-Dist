@@ -24,7 +24,7 @@ Seluruh berkas uji, kebijakan (`policy/`), status *anti-rollback* (`seq_state.js
 ---
 
 ## Cara Menjalankan (Windows x64)
-1. Unduh arsip rilis terbaru di folder `releases/` (contoh: `ZentyAeroPQC-v0.1.0-alpha.1-windows-x64.zip`) dan ekstrak ke folder lokal Anda. Periksa integritas berkas melalui `SHA256SUMS.txt` dan baca `RELEASE_NOTES.md`.
+1. Unduh arsip rilis terbaru di folder `releases/` (contoh: `ZentyAeroPQC-v0.1.0-alpha.2-windows-x64.zip`) dan ekstrak ke folder lokal Anda. Periksa integritas berkas melalui `SHA256SUMS.txt` dan baca `RELEASE_NOTES.md`.
 2. Klik ganda `ZentyAeroPQC.exe` atau jalankan `start-zentyaeropqc.bat` (antarmuka desktop berjalan lokal pada `http://127.0.0.1:9537/`).
 3. Untuk menghentikan proses latar belakang, jalankan `stop-zentyaeropqc.bat`.
 4. *(Opsional)* Jika Anda memiliki berkas `license.lic` terbitan **CTARTech License Authority**, letakkan di folder yang sama dengan `ZentyAeroPQC.exe` atau unggah melalui menu **Subscription & License** di dalam aplikasi.
