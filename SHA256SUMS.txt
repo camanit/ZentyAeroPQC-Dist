@@ -1,0 +1,2 @@
+b7b3722ed0d88f94458a83dabb3b1edad1fb82a47495156b93d4f37d5b3f6fcc  ZentyAeroPQC.exe
+68308784f07176a47eb617582b4ded380982d9e9a7b76f640403da384a7b1378  releases/ZentyAeroPQC-v0.1.0-alpha.1-windows-x64.zip
